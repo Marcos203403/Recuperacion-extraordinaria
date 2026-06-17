@@ -25,5 +25,6 @@
       </library>
     </orderEntry>
     <orderEntry type="library" name="mockito.core" level="project" />
+    <orderEntry type="library" name="mariadb.jdbc.java.client" level="project" />
   </component>
 </module>
