@@ -12,6 +12,10 @@ public abstract class RepositoryFactory {
         if ("MEMORIA".equals(tipo)) {
             return new MemoriaRepositoryFactory();
         }
+        if ("MARIADB".equals(tipo)){
+            return new DbRepositoryFactory();
+
+        }
         throw new IllegalArgumentException("Entorno de base de datos no soportado");
     }
 }
