@@ -7,7 +7,7 @@ public class Vehiculo {
     private String modelo;
     private int idCliente;
 
-}
+
 
     public Vehiculo() {
     }

@@ -1,15 +1,15 @@
 package domain;
 
-public class OrdenTrabajo {
+public class OrdenDeTrabajo {
     private int id;
     private String descripcionAveria;
     private String estado;
     private int idVehiculo;
 
-    public OrdenTrabajo() {
+    public OrdenDeTrabajo() {
     }
 
-    public OrdenTrabajo(int id, String descripcionAveria, String estado, int idVehiculo) {
+    public OrdenDeTrabajo(int id, String descripcionAveria, String estado, int idVehiculo) {
         this.id = id;
         this.descripcionAveria = descripcionAveria;
         this.estado = estado;
